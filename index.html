@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Falsafa Quiz - Sardorbek</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>📚 Falsafa Quiz</h1>
+
+  <!-- MUALLIF -->
+  <div style="text-align:center; padding: 10px 0 5px; font-size: 1rem; color: #8e2de2; font-weight: bold;">
+    👤 Sardorbek &nbsp;|&nbsp; 📲 <a href="https://t.me/Yaxshibola" target="_blank" style="color:#8e2de2; text-decoration:none;">@Yaxshibola</a>
+  </div>
+
+  <!-- BLOCK TANLASH -->
+  <div id="menu">
+    <button onclick="startBlock(1)">1-Block (1–50)</button>
+    <button onclick="startBlock(2)">2-Block (51–100)</button>
+    <button onclick="startBlock(3)">3-Block (101–150)</button>
+    <button onclick="startBlock(4)">4-Block (151–200)</button>
+    <button onclick="startBlock(5)">5-Block (201–247)</button>
+    <button onclick="startBlock(6)">6-Block (250–300)</button>
+    <button onclick="startBlock(7)">7-Block (300–334)</button>
+    <button onclick="startAll()">📘 Hammasi</button>
+    <button onclick="startRandom()">🎲 Random (50)</button>
+  </div>
+
+  <!-- QUIZ -->
+  <div id="quiz" class="hidden">
+    <div id="counter"></div>
+    <div id="question"></div>
+    <div id="options"></div>
+    <div id="info"></div>
+    <button onclick="nextQuestion()">➡️ Keyingi</button>
+    <button onclick="finishQuiz()">⛔ Tugatish</button>
+  </div>
+
+  <!-- NATIJA -->
+  <div id="result" class="hidden"></div>
+
+  <!-- FOOTER -->
+  <div style="text-align:center; padding: 15px; font-size: 0.85rem; color: #aaa; border-top: 1px solid #eee; margin-top: 10px;">
+    🛠 Yaratuvchi: <b style="color:#8e2de2;">Sardorbek</b> &nbsp;|&nbsp;
+    <a href="https://t.me/Yaxshibola" target="_blank" style="color:#8e2de2; text-decoration:none;">@Yaxshibola</a>
+  </div>
+
+</div>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
